@@ -1,0 +1,26 @@
+*{margin: 0px ; padding: opx;}
+.padre{
+    background-color: aqua;
+    padding: 5px;
+    margin: 5px;
+    height: 550px;
+}
+.titulo{
+    background-color: bisque;
+    magin: 5px;
+}
+.titulo li{
+    display: inline;
+    text-decoration: none;
+    height: 15%;
+}
+.contenido{
+    background-color: bisque;
+    margin: 5px;
+    height: 70%;
+}
+.pie{
+    background-color: bisque;
+    margin: 5px;
+    height: 10%;
+}
